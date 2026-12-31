@@ -29,20 +29,20 @@ The project focuses on frontend website development, page structure, styling, la
 <h2>Program walk-through:</h2>
 
 <p align="center">
-Change Directory Permission: <br/>
-<img src="https://imgur.com/VUyEl4e.png" height="80%" width="80%" alt="Change Directory Permission"/>
+Header: <br/>
+<img src="https://imgur.com/dA8gF4P.png" height="80%" width="80%" alt="Change Directory Permission"/>
 <br />
 <br />
-Change File Permission on Hidden Files:  <br/>
-<img src="https://imgur.com/fGgXLot.png" height="80%" width="80%" alt="Change File Permission on Hidden Files"/>
+Body 1:  <br/>
+<img src="https://imgur.com/3wcrSEy.png" height="80%" width="80%" alt="Change File Permission on Hidden Files"/>
 <br />
 <br />
-Change File Permission: <br/>
-<img src="https://imgur.com/0FNnVbK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Body 2: <br/>
+<img src="https://imgur.com/icRv2kb.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-File Permission in Linux:  <br/>
-<img src="https://imgur.com/uplz9np.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Footer:  <br/>
+<img src="https://imgur.com/71AacDe.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 
